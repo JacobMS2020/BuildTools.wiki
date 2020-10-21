@@ -1,39 +1,39 @@
---- Software Install ---
+# --- Software Install ---
 Tick the software you want to install and click the install button.
 
 You can add more EXE software installers into the "Software" folder found in the root directory of the script. The program will automatically add these installers on startup.
 
---- Chrome Button ---
+# --- Chrome Button ---
 Sets Google Chrome as the default browser if it is installed. This uses 3rd party software to do so.
 
---- Fast Boot Button ---
+# --- Fast Boot Button ---
 Turns windows 10 fast boot On or Off
 
---- Taskbar Icons Button --
+# --- Taskbar Icons Button --
 This button disables the, "Cortana" and "Task View" buttons on the taskbar. It also sets the "Search" box to be just a search button next to the start menu.
 
 Explorer needs to be restarted for these actions to update (there is a button for doing that)
 
---- Restart Explorer Button ---
+# --- Restart Explorer Button ---
 Uses the kill command to kill  windows explorer and then restarts it.
 
---- Update Windows Button ---
+# --- Update Windows Button ---
 Shortcut to the windows updates settings page.
 
---- Setup AnyDesk Button ---
+# --- Setup AnyDesk Button ---
 Copies the AnyDesk.exe program to the desktop for quick and easy remote access to help customers.
 
 This also renames the file on the desktop to AnyDesk - Help.exe.
 
---- Computer Name ---
+# --- Computer Name ---
 Using the change button the program will change the computer name to whatever is in the input box to the right of the button.
 
 The Default name is the year followed by "-Laptop", but you can change this.
 
---- Reboot and Startup Button ---
+# --- Reboot and Startup Button ---
 Forces the computer to reboot (will still do updates) and then will reload the Build Tools program.
 
---- Server/Client ---
+# --- Server/Client ---
 Used to copy information from one computer to the other computers clipboard (Ready to just CTRL+V - Past). This can be things like license keys or login info you have on one computer but not the other.
 
 The server is the computer you want to copy info from;  So on both computers, the server IP and Port number will be the same.
@@ -56,7 +56,7 @@ Connects to the server via the IP address and port number and then pulls the inf
 Update and Copy
 Same as the client button but automatically copy's the information in the input box.
 
---- Folder Copy ---
+# --- Folder Copy ---
 Browse to the folder you want to copy from (This might be an external hard drive)
 
 You do NOT need to have ownership/read permissions of the folder or sub-folders for this command to work.
