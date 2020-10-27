@@ -3,6 +3,9 @@
 ## Version Log
 See commits for more info.
 
+### 4.0.2.3
+CHANGE/FIX - Added the /xjd option to the robocopy command "Copy all but AppData". This will fix a number of strange issues the copy command was running into.
+
 ### 4.0.2.0
 ADDED - Add Installers button.
 ADDED - Lable "Clipboard history..." showing what the combo at the bottom of the screen does.
