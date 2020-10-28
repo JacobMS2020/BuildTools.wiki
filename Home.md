@@ -3,8 +3,10 @@
 ## Version Log
 See commits for more info.
 
-### 4.0.2.3 - Bugfix
-BUG FIX - Added the /xjd option to the robocopy command "Copy all but AppData". This will fix a number of strange issues the copy command was running into.
+### 4.0.3.0
+BUGFIX - Added the /xjd option to the robocopy command "Copy all but AppData". This will fix a number of strange issues the copy command was running into.
+
+CHANGE - The computer will restart but Build Tools will no longer autostart as this is not working on some computers.
 
 ### 4.0.2.0
 ADDED - Add Installers button.
