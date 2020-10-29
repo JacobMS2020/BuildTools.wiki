@@ -3,11 +3,13 @@
 ## Version Log
 See commits for more info.
 
-### 4.1
+### 4.1 (4.1.0.1)
 ADDED - Program can now be updated on the fly
 
 CHANGED - The way the version number is compared to the current version (most up to date version)
 CHANGED - website redirect
+
+note: 4.1.0.1 was for testing the download
 
 ### 4.0.3.0
 BUGFIX - Added the /xjd option to the robocopy command "Copy all but AppData". This will fix a number of strange issues the copy command was running into.
