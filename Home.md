@@ -3,6 +3,12 @@
 ## Version Log
 See commits for more info.
 
+### 4.1.0.3 - Unreleaced
+REMOVED - The change user name button
+
+CHANGED - The wording on the "Fast boot" function message box. 
+Note: Fast boot does not always edit the fast boot settings. Though the status on the button will be correct.
+
 ### 4.1 (4.1.0.1)
 ADDED - Program can now be updated on the fly
 
