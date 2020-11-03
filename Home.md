@@ -3,7 +3,7 @@
 ## Version Log
 See commits for more info.
 
-### 4.1.0.3 - Unreleaced
+### 4.1.0.3
 REMOVED - The change user name button
 
 CHANGED - The wording on the "Fast boot" function message box. 
