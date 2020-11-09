@@ -3,6 +3,13 @@
 ## Version Log
 See commits for more info.
 
+### 4.1.1
+ADDED - Power options shortcut
+
+CHANGED - Exit logging and process to better prevent future issues with functions.
+CHANGED - Size of GUI
+CHANGED - Logging
+
 ### 4.1.0.3
 REMOVED - The change user name button
 
