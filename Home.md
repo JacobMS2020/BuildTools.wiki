@@ -5,9 +5,13 @@ See commits for more info.
 
 ### 5 (5.1.0.0) - Big Data
 ADDED/CHANGED - The way Folders and Files and copied from one computer to the other. This is an overhauled.
+
 ADDED - Import outlook Stream_Autocompleat file! this is the contacts autofill file. Completely automated.
+
 ADDED - Drive to Drive and Backup options when copying data.
+
 ADDED - More known directories that can be copied from and you can add to this in the .txt file in the "Build Tools" folder.
+
 ADDED - New colors.
 
 CHANGED - The height of the GUI to allow two more installers if needed.
