@@ -7,10 +7,10 @@ You can add more EXE software installers into the "Software" folder found in the
 Sets Google Chrome as the default browser if it is installed. This uses 3rd party software to do so.
 
 # --- Fast Boot Button ---
-Turns windows 10 fast boot On or Off
+Turns windows 10 fast boot On or Off (only on some computers)
 
 # --- Taskbar Icons Button --
-This button disables the, "Cortana" and "Task View" buttons on the taskbar. It also sets the "Search" box to be just a search button next to the start menu.
+This button disables the "Cortana" and "Task View" buttons on the taskbar. It also sets the "Search" box to be just a search button next to the start menu.
 
 Explorer needs to be restarted for these actions to update (there is a button for doing that)
 
@@ -31,7 +31,7 @@ Using the change button the program will change the computer name to whatever is
 The Default name is the year followed by "-Laptop", but you can change this.
 
 # --- Reboot and Startup Button ---
-Forces the computer to reboot (will still do updates) and then will reload the Build Tools program.
+Forces the computer to reboot (will still do updates).
 
 # --- Server/Client ---
 Used to copy information from one computer to the other computers clipboard (Ready to just CTRL+V - Past). This can be things like license keys or login info you have on one computer but not the other.
@@ -54,21 +54,15 @@ Client Button
 Connects to the server via the IP address and port number and then pulls the information from the server programs input box into the client programs input box, ready for you to copy.
 
 Update and Copy
-Same as the client button but automatically copy's the information in the input box.
+Same as the client button but automatically copies the information in the input box.
 
 # --- Folder Copy ---
-Browse to the folder you want to copy from (This might be an external hard drive)
-
-You do NOT need to have ownership/read permissions of the folder or sub-folders for this command to work.
-
-Copy (All but AppData) Button:
-This will copy the contents of the "From folder" to the "To folder" excluding the folder "Appdata" - This is used when setting up a new computer and copy from the old computers hard drive (or SSD).
-
-A confirmation box will show the directory tree.
-
-Copy Chrome Data Button:
-This command is used when you have selected a windows user folder that had Google Chrome installed on it.
-
-This will copy the "Default folder" from the old windows user account appdata to the "New user account Google Chrome appdata Default folder"
-
-A confirmation box will show the directory tree.
+### Backup Folders / Drive to Drive
+This tool will use robocopy to copy the file from a user profile to an external hard drive for transfer to another computer. Use Import Folders after on the new computer.
+Or, if you use 'drive to drive' you can copy the file directly from a user profile to a new user profile. 
+### Import Folders
+This tool is used once you have backed files up to an external hard drive using the aforementioned tool.
+### Import Outlook Autocomplete
+This tool will automatically import and setup the outlook stream_autocompleate file found under RomaCache in the Local AppData folder.
+You will first need to use the aforementioned 'Backup Folders' tool to extract the RomaCache folder into the root of the new user profile directory.
+This tool will walk you through steep by steep. 
