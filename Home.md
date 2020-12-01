@@ -3,6 +3,9 @@
 ## Version Log
 See commits for more info.
 
+### 5.1.0.2
+Bugfix - Changed error logging and error message box display. 
+
 ### 5 (5.1.0.0) - Big Data
 ADDED/CHANGED - The way Folders and Files and copied from one computer to the other. This is an overhauled.
 
