@@ -36,9 +36,9 @@ Forces the computer to reboot (will still do updates).
 # --- Server/Client ---
 Used to copy information from one computer to the other computers clipboard (Ready to just CTRL+V - Past). This can be things like license keys or login info you have on one computer but not the other.
 
-The server is the computer you want to copy info from;  So on both computers, the server IP and Port number will be the same.
+The server is the computer you want to copy info from; On both computers the server IP and Port number will be the same as the host computer (note: use the + button to cycle through IP addresses).
 
-Port: can be anything.
+Port: can be anything that is not being used (5432, 3001 or 3000 are often good options).
 
 Server IP: The IP address of the server computer on the same LAN network as the client program.
 
