@@ -3,6 +3,11 @@
 ## Version Log
 See commits for more info.
 
+### 6.0.0.0
+CHANGED - the way software is installed. Software is now installed using the winget command.
+
+CHANGED - the default TCP server port
+
 ### 5.1.0.2
 Bugfix - Changed error logging and error message box display. 
 
