@@ -1,7 +1,7 @@
 # --- Software Install ---
 Tick the software you want to install and click the install button.
 
-You can add more EXE software installers into the "Software" folder found in the root directory of the script. The program will automatically add these installers on startup.
+You can add more winget packets (v6.0.0.0+) using the installers.txt file found in the "Build Tools" directory. The program will automatically add these installers once rebooted.
 
 # --- Chrome Button ---
 Sets Google Chrome as the default browser if it is installed. This uses 3rd party software to do so.
