@@ -3,6 +3,13 @@
 ## Version Log
 See commits for more info.
 
+### 6.1.0.0
+ADDED a button to cycle the IP addresses of the computer for the TCP server input box.
+
+REMOVED $DirInstallers as there is no longer a installers directory
+
+FIXED Add installers button
+
 ### 6.0.0.0
 CHANGED - the way software is installed. Software is now installed using the winget command.
 
