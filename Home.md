@@ -10,7 +10,7 @@ REMOVED $DirInstallers as there is no longer a installers directory
 
 FIXED Add installers button
 
-### 6.0.0.0
+### 6.0.0.0 - Crunchy Packet
 CHANGED - the way software is installed. Software is now installed using the winget command.
 
 CHANGED - the default TCP server port
